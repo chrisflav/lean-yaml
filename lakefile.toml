@@ -6,6 +6,17 @@ testDriver = "yamlTest"
 [[require]]
 name = "Parser"
 git = "https://github.com/fgdorais/lean4-parser"
+rev = "58a91f1f8e4ddfa048f30708ea6f7f0c695a3ee3"
+
+[[require]]
+name = "UnicodeBasic"
+git = "https://github.com/fgdorais/lean4-unicode-basic"
+rev = "68349f4c3ae229bf2c41164eed0ec443edeb1425"
+
+[[require]]
+name = "batteries"
+git = "https://github.com/leanprover-community/batteries"
+rev = "v4.37.0"
 
 [leanOptions]
 pp.unicode.fun = true # pretty-prints `fun a ↦ b`
